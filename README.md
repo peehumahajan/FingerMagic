@@ -70,7 +70,9 @@ FingerMagic uses MediaPipe Hand Landmarker to detect hand landmarks in real time
 ## 👩‍💻 Creator
 
 **Peehu**
+## 🔴 Live Demo
 
+Try FingerMagic here: 
 Project: FingerMagic
 
 ---
